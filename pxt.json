@@ -7,12 +7,19 @@
     },
     "files": [
         "README.md",
+        "zona0-v3.md",
         "zona0.md",
+        "zona1-v3.md",
         "zona1.md",
+        "zona2-v3.md",
         "zona2.md",
+        "zona3-v3.md",
         "zona3.md",
+        "zona4-v3.md",
         "zona4.md",
+        "zona5-v3.md",
         "zona5.md",
+        "zona6-v3.md",
         "zona6.md"
     ],
     "supportedTargets": [
