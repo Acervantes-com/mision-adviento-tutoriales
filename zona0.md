@@ -19,10 +19,6 @@ Pulsa el boton verde **Ejecutar**. Chispi aparecera a tu lado.
 
 Cierra el codigo y pulsa el **BOTON DORADO** de la plaza.
 
-```template
-
-```
-
 ```ghost
 agent.teleportToPlayer()
 ```
