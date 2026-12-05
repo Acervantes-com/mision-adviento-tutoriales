@@ -1,0 +1,16 @@
+{
+    "name": "mision-adviento-tutoriales",
+    "version": "1.0.0",
+    "description": "Mision Adviento tutorials",
+    "dependencies": {
+        "core": "*"
+    },
+    "files": [
+        "README.md",
+        "main.ts"
+    ],
+    "supportedTargets": [
+        "minecraft"
+    ],
+    "preferredEditor": "blocksprj"
+}
