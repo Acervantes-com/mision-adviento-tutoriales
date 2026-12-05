@@ -7,7 +7,13 @@
     },
     "files": [
         "README.md",
-        "main.ts"
+        "zona0.md",
+        "zona1.md",
+        "zona2.md",
+        "zona3.md",
+        "zona4.md",
+        "zona5.md",
+        "zona6.md"
     ],
     "supportedTargets": [
         "minecraft"
