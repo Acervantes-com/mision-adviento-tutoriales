@@ -10,3 +10,7 @@ al entrar en cada zona. Generados automaticamente; no editar a mano.
 - [El Bosque: los farolillos](https://minecraft.makecode.com/?ipc=1&inGame=1&noRunOnX=1#tutorial:https://github.com/Acervantes-com/mision-adviento-tutoriales/zona4-v3)
 - [El Lago: el puente](https://minecraft.makecode.com/?ipc=1&inGame=1&noRunOnX=1#tutorial:https://github.com/Acervantes-com/mision-adviento-tutoriales/zona5-v3)
 - [La Torre: la estrella](https://minecraft.makecode.com/?ipc=1&inGame=1&noRunOnX=1#tutorial:https://github.com/Acervantes-com/mision-adviento-tutoriales/zona6-v3)
+
+## Mision Adviento 2 (los 24 huecos)
+
+Tutoriales `diaN` (dia 0 = plaza, 1-24, 25 = Navidad).
